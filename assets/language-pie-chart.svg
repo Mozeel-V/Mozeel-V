@@ -10,7 +10,7 @@
   </style>
   <rect width="820" height="390" class="bg" rx="12" />
   <text x="38" y="46" class="title">Project Language Distribution</text>
-  <text x="38" y="68" class="subtitle">Auto-updated via GitHub Actions • Last refresh: 2026-12-10</text>
+  <text x="38" y="68" class="subtitle">Auto-updated via GitHub Actions • Last refresh: 2026-12-11</text>
   <g>
     <path d="M 210 195 L 285.40805680503297 275.08511078152367 A 110 110 0 0 0 210 85 Z" fill="#3b82f6" />
     <path d="M 210 195 L 108.54713038518199 237.51253046948318 A 110 110 0 0 0 285.40805680503297 275.08511078152367 Z" fill="#f59e0b" />
